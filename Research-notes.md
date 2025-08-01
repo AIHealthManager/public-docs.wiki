@@ -43,3 +43,7 @@ I passed a prompt - I broke my arm at august 2004 , can you add it to the histor
 The result:
 
 The AI agent just added the entity data - name: broken arm, severity: severe. The AI Agent didn't asked more questions to clarify details like which arm was broken, where exactly and etc. The model used for that is gpt-4o-2024-08-06.
+
+### Experiment 2
+
+Used the same instructions and prompt as in experiment 1, but with model gpt-4.1-2025-04-14, which is newer and more advanced. The result was the same - the AI agent added the entity, without to make further clarifications.
